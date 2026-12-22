@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #eef4ff, #dfeaff);
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: min(600px, 100%);
+    padding: 40px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(37, 99, 235, 0.15);
+}
+
+h1 {
+    margin: 0 0 12px;
+    color: #1d4ed8;
+    font-size: clamp(28px, 5vw, 42px);
+}
+
+p {
+    margin: 0;
+    color: #4b5563;
+    font-size: 18px;
+}
